@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nizhal Photography</title>
+    <meta name="description"
+        content="Get in touch with Nizhal Photography to discuss your next photo session or event.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-info {
+            background-color: var(--bg-darker);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #222;
+        }
+
+        .contact-item {
+            margin-bottom: 25px;
+        }
+
+        .contact-item h3 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .contact-form {
+            background-color: var(--bg-darker);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #222;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            background-color: var(--bg-dark);
+            border: 1px solid #333;
+            color: var(--text-light);
+            border-radius: 4px;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            background-color: #222;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 40px;
+        }
+
+        .success-msg {
+            display: none;
+            background-color: rgba(40, 167, 69, 0.1);
+            color: #28a745;
+            border: 1px solid #28a745;
+            padding: 20px;
+            border-radius: 4px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Nizhal Photography Logo">
+            </a>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="booking.html" class="btn btn-outline nav-btn">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header text-center py-5">
+        <div class="container">
+            <h1 class="section-title">Get In Touch</h1>
+            <p class="section-subtitle">We’d love to hear from you. Let's create something beautiful together.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section pb-5 pt-0">
+        <div class="container contact-grid">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Studio Address</h3>
+                    <p>80ft Road, Anna Nagar<br>Madurai-20, Tamilnadu</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email Address</h3>
+                    <p><a href="mailto:thalathalapathy0521@gmail.com">thalathalapathy0521@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone Number</h3>
+                    <p>Phone: Available on request</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Office Hours</h3>
+                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: By Appointment</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Follow Us</h3>
+                    <div class="social-links" style="margin-top: 10px;">
+                        <a href="#">IG</a>
+                        <a href="#">FB</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form (Formspree integration ready) -->
+            <div class="contact-form">
+                <form id="my-form" action="https://formspree.io/f/mnjgjgpp" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required placeholder="Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" required
+                            placeholder="jane@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" placeholder="(123) 456-7890">
+                    </div>
+                    <div class="form-group">
+                        <label for="event_date">Event Date (Optional)</label>
+                        <input type="date" id="event_date" name="event_date" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" rows="5" required
+                            placeholder="Tell us about your project or event..."></textarea>
+                    </div>
+                    <button type="submit" id="my-form-button" class="btn btn-primary" style="width: 100%;">Send
+                        Message</button>
+                    <p id="my-form-status" class="success-msg"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Google Map Placeholder -->
+        <div class="container">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15729.807185072044!2d78.14022065!3d9.9296531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c5cff6a75f1b%3A0xc3f8e583c834d852!2sAnna%20Nagar%2C%20Madurai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <img src="images/logo.png" alt="Nizhal Photography" class="footer-logo">
+                <p>Capturing shadows, light, and everything beautiful in between.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:thalathalapathy0521@gmail.com">thalathalapathy0521@gmail.com</a></p>
+                <p>Location: 80ft Road, Anna Nagar, Madurai-20, Tamilnadu</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nizhal Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Formspree AJAX Submission Script
+        var form = document.getElementById("my-form");
+
+        async function handleSubmit(event) {
+            event.preventDefault();
+            var status = document.getElementById("my-form-status");
+            var data = new FormData(event.target);
+
+            fetch(event.target.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    status.innerHTML = "Thanks for your submission! We will get back to you soon.";
+                    status.style.display = "block";
+                    status.style.color = "#28a745";
+                    status.style.backgroundColor = "rgba(40, 167, 69, 0.1)";
+                    status.style.borderColor = "#28a745";
+                    form.reset();
+                } else {
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            status.innerHTML = data["errors"].map(error => error["message"]).join(", ");
+                        } else {
+                            status.innerHTML = "Oops! There was a problem submitting your form";
+                        }
+                        status.style.display = "block";
+                        status.style.color = "#dc3545";
+                        status.style.backgroundColor = "rgba(220, 53, 69, 0.1)";
+                        status.style.borderColor = "#dc3545";
+                    })
+                }
+            }).catch(error => {
+                status.innerHTML = "Oops! There was a problem submitting your form";
+                status.style.display = "block";
+                status.style.color = "#dc3545";
+                status.style.backgroundColor = "rgba(220, 53, 69, 0.1)";
+                status.style.borderColor = "#dc3545";
+            });
+        }
+
+        form.addEventListener("submit", handleSubmit);
+    </script>
+</body>
+
+</html>

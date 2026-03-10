@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Pricing | Nizhal Photography</title>
+    <meta name="description" content="View our photography packages for weddings, portraits, and events.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .pricing-section {
+            padding: 40px 0;
+            border-bottom: 1px solid #222;
+        }
+        .pricing-section:last-child {
+            border-bottom: none;
+        }
+        .pricing-section h2 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+        
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .pricing-card {
+            background-color: var(--bg-darker);
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 350px;
+            text-align: center;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 20px rgba(255, 193, 7, 0.1);
+            transform: scale(1.05);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+
+        .package-name {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .package-price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .package-features {
+            margin-bottom: 30px;
+            text-align: left;
+            flex-grow: 1;
+        }
+
+        .package-features li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .package-features li::before {
+            content: '✓';
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .custom-quote {
+            background: linear-gradient(135deg, rgba(255,193,7,0.1) 0%, rgba(17,17,17,1) 100%);
+            border: 1px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 50px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        @media (max-width: 768px) {
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+            .pricing-card.featured:hover {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Nizhal Photography Logo">
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html" class="btn btn-outline nav-btn">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header text-center py-5">
+        <div class="container">
+            <h1 class="section-title">Investment & Packages</h1>
+            <p class="section-subtitle">Transparent pricing for your most cherished moments.</p>
+        </div>
+    </section>
+
+    <div class="container py-5 pt-0">
+        
+        <!-- Wedding Packages -->
+        <section class="pricing-section">
+            <h2>Wedding Photography</h2>
+            <div class="pricing-cards">
+                <!-- Bronze/Basic Tier -->
+                <div class="pricing-card">
+                    <h3 class="package-name">Essential</h3>
+                    <div class="package-price">$1,800</div>
+                    <ul class="package-features">
+                        <li>6 Hours of Coverage</li>
+                        <li>1 Photographer</li>
+                        <li>High-Resolution Digital Gallery</li>
+                        <li>Print Release</li>
+                        <li>Pre-Wedding Consultation</li>
+                    </ul>
+                    <a href="booking.html?package=essential" class="btn btn-outline">Book Essential</a>
+                </div>
+
+                <!-- Silver/Featured Tier -->
+                <div class="pricing-card featured">
+                    <h3 class="package-name">Classic</h3>
+                    <div class="package-price">$2,600</div>
+                    <ul class="package-features">
+                        <li>8 Hours of Coverage</li>
+                        <li>2 Photographers</li>
+                        <li>Complimentary Engagement Session</li>
+                        <li>High-Resolution Digital Gallery</li>
+                        <li>Custom Leather Photo Album (8x8)</li>
+                    </ul>
+                    <a href="booking.html?package=classic" class="btn btn-primary">Book Classic</a>
+                </div>
+
+                <!-- Gold/Premium Tier -->
+                <div class="pricing-card">
+                    <h3 class="package-name">Premium</h3>
+                    <div class="package-price">$3,500</div>
+                    <ul class="package-features">
+                        <li>Full Day Coverage (up to 12 hrs)</li>
+                        <li>2 Photographers</li>
+                        <li>Engagement & Bridal Session</li>
+                        <li>High-Resolution Digital Gallery</li>
+                        <li>Premium Heirloom Album (10x10)</li>
+                        <li>Canvas Wall Art (16x24)</li>
+                    </ul>
+                    <a href="booking.html?package=premium" class="btn btn-outline">Book Premium</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portrait Sessions -->
+        <section class="pricing-section">
+            <h2>Portrait Sessions</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3 class="package-name">Studio Mini</h3>
+                    <div class="package-price">$250 <span>/session</span></div>
+                    <ul class="package-features">
+                        <li>30 Minute Studio Session</li>
+                        <li>One Outfit</li>
+                        <li>10 Retouched Digital Images</li>
+                        <li>Online Delivery Gallery</li>
+                    </ul>
+                    <a href="booking.html?package=studio_mini" class="btn btn-outline">Book Mini</a>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="package-name">Location Portrait</h3>
+                    <div class="package-price">$450 <span>/session</span></div>
+                    <ul class="package-features">
+                        <li>90 Minute On-Location Session</li>
+                        <li>Up to 2 Outfit Changes</li>
+                        <li>30 Retouched Digital Images</li>
+                        <li>Print Release</li>
+                    </ul>
+                    <a href="booking.html?package=location" class="btn btn-outline">Book Location</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Coverage -->
+        <section class="pricing-section">
+            <h2>Event Coverage</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card" style="max-width: 500px;">
+                    <h3 class="package-name">Corporate & Private Events</h3>
+                    <div class="package-price">$200 <span>/hour</span></div>
+                    <ul class="package-features">
+                        <li>Minimum 2 Hours Booking</li>
+                        <li>Candid & Setup Shots</li>
+                        <li>Quick Turnaround (48 Hours)</li>
+                        <li>Commercial Usage Rights</li>
+                        <li>High-Resolution Download Link</li>
+                    </ul>
+                    <a href="booking.html?package=event" class="btn btn-outline">Inquire for Event</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Quote -->
+        <div class="custom-quote">
+            <h2 style="color: var(--text-light); margin-bottom: 15px;">Looking for something unique?</h2>
+            <p style="margin-bottom: 30px; font-size: 1.1rem;">Destination weddings, multi-day events, or specific commercial projects require a tailored approach. Let's discuss your vision.</p>
+            <a href="contact.html" class="btn btn-primary">Request a Custom Quote</a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <img src="images/logo.png" alt="Nizhal Photography" class="footer-logo">
+                <p>Capturing shadows, light, and everything beautiful in between.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:thalathalapathy0521@gmail.com">thalathalapathy0521@gmail.com</a></p>
+                <p>Location: 80ft Road, Anna Nagar, Madurai-20, Tamilnadu</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nizhal Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

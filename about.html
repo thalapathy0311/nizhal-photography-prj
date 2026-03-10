@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Nizhal Photography</title>
+    <meta name="description" content="Learn more about the photographer behind Nizhal Photography.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 20px 20px 0 var(--primary-color);
+        }
+        .about-content h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Nizhal Photography Logo">
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html" class="active">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html" class="btn btn-outline nav-btn">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header text-center py-5">
+        <div class="container">
+            <h1 class="section-title">About Us</h1>
+            <p class="section-subtitle">Chasing light and capturing raw emotion.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section py-5">
+        <div class="container about-grid">
+            <div class="about-image-wrapper">
+                <!-- Placeholder for Professional headshot -->
+                <img src="https://images.unsplash.com/photo-1554046920-90dcac824c0e?auto=format&fit=crop&q=80&w=800" alt="Photographer Headshot" class="about-img">
+            </div>
+            <div class="about-content">
+                <h2>The Story Behind the Lens</h2>
+                <p>Hello! I founded Nizhal Photography with a simple mission: to freeze life's fleeting moments into timeless works of art. From intimate wedding ceremonies to dynamic corporate events, I believe every occasion has a unique narrative waiting to be told.</p>
+                <p class="mt-4">My philosophy is rooted in authenticity. I don't just pose subjects; I guide them to express their genuine selves. With over 10 years of experience, a keen eye for detail, and an unrelenting passion for storytelling, I ensure that every photograph resonates with emotion.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Weddings</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10</h3>
+                        <p>Years Exp.</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15</h3>
+                        <p>Awards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section class="section py-5 bg-darker" style="background-color: var(--bg-darker);">
+        <div class="container text-center">
+            <h2 class="section-title">Fun Facts</h2>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px;">
+                <div style="background: var(--bg-dark); padding: 30px; border-radius: 8px; width: 300px;">
+                    <h3 style="color: var(--primary-color);">Coffee Lover</h3>
+                    <p>I function entirely on dark roast coffee and creative adrenaline.</p>
+                </div>
+                <div style="background: var(--bg-dark); padding: 30px; border-radius: 8px; width: 300px;">
+                    <h3 style="color: var(--primary-color);">Traveler</h3>
+                    <p>My camera has been to 15 different countries and counting.</p>
+                </div>
+                <div style="background: var(--bg-dark); padding: 30px; border-radius: 8px; width: 300px;">
+                    <h3 style="color: var(--primary-color);">Dog Parent</h3>
+                    <p>I will absolutely take pictures of your pets if they're around!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <img src="images/logo.png" alt="Nizhal Photography" class="footer-logo">
+                <p>Capturing shadows, light, and everything beautiful in between.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:thalathalapathy0521@gmail.com">thalathalapathy0521@gmail.com</a></p>
+                <p>Location: 80ft Road, Anna Nagar, Madurai-20, Tamilnadu</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nizhal Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
